@@ -1,0 +1,13 @@
+Package: Friedman
+Title: Create multiple Plot
+Version: 0.0.0.9000
+Authors@R: 
+    person("Jenkin", "Wang", , "jenkinwang", role = c("aut", "cre"))
+Description: By making it easy for users to define dependent and independent variables, this R package provides a versatile framework for data analysis. By combining data processing and visualization tools into a single interface, it simplifies typical data analysis procedures. A range of graphical outputs, including lattice plots for conditioning on multiple factors, scatter plots for evaluating variable correlations, and histograms for distribution analysis, enables users to investigate linkages within their data rapidly.
+Depends: R (>=3.1.2)
+Imports: ggplot2, mass
+License: CC0
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+LazyDate: True
